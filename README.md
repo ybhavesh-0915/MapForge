@@ -183,7 +183,7 @@ https://github.com/user-attachments/assets/dcf9f008-6cb0-4dbc-a9e7-76da92102702
   <h3>Built with love by the Map-Forge Team</h3>
   <br/>
   <p>
-    <img src="https://img.shields.io/badge/Database-Shreyas_Mahajan-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Shreyas"/>
+    <img src="https://img.shields.io/badge/Database-Shreyas_Mahajan_&_Bhavesh_Yadav-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Shreyas"/>
     &nbsp;&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/Python-Justin_Roy-009688?style=for-the-badge&logo=python&logoColor=white" alt="Justin"/>
     &nbsp;&nbsp;&nbsp;
